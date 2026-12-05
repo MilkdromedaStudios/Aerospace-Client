@@ -44,8 +44,8 @@ def main():
     count = gui.save_all(overlay)
     print("sky + paintings…")
     count += world.save_all(overlay)
-    print("panorama (this takes a minute)…")
-    panorama.generate(os.path.join(title, "background"), 512)
+    print("panorama (ray-traced; this takes a while)…")
+    panorama.generate(os.path.join(title, "background"), 1024)
     print("done: %d sprites + 6 panorama faces + branding" % count)
 
 
