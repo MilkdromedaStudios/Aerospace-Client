@@ -105,7 +105,7 @@ Client mods only read your own keyboard and mouse, and shaders only restyle the 
 
 **Game assets**
 - "AEROSPACE" title logo, subtitle and loading logo
-- Seamless deep-space title panorama (ringed gas giant, blue world, nebulae)
+- Ray-traced deep-space title panorama: a black hole with a lensed, Doppler-beamed accretion disk, a supernova and its remnant, a star-forming nebula with dust pillars, a spiral galaxy and the Milky Way
 - Interface skin: buttons, sliders, text fields, tabs, checkboxes, scroll bars, hotbar, crosshair, tooltips, menu backgrounds
 - Sky: the Moon is a ringed ice world with all eight phases, new Sun, starfield End sky
 - 145 space-themed splash texts, reworded menus ("Solo Mission", "Mission Paused", ...)
